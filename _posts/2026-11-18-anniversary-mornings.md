@@ -18,9 +18,18 @@ description: 아이의 50일과 100일, 생일을 떠올리는 아침. 작은 �
 
 ## 아침에 한 번
 
+<div class="article-with-image" markdown="1">
+<div markdown="1">
+
 아이의 50일과 100일 단위 기념일, 매년 생일에 알림을 예약합니다. 같은 날에는 한 번, iPhone의 현지 시각 오전 9시로 정했어요.
 
 아침에 기념일을 알면 하루 중 마음이 내킬 때 사진을 한 장 남기거나 짧게 적어 둘 수 있어요.
+
+</div>
+
+{% include article-image.html src="/assets/images/articles/tiny-v150.webp" alt="작은 위로 1.5.0 기념일 알림 도식. 50일, 100일마다, 매년 생일." width=944 height=344 caption="1.5.0에서는 기념일 알림을 켜면 해당 날짜의 iPhone 현지 시각 오전 9시에 알림을 예약해요." %}
+
+</div>
 
 ## 기억하는 방법은 각자 다르니까
 
