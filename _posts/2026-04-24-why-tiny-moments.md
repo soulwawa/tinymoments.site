@@ -8,10 +8,7 @@ description: 왜 '작은 위로'를 만들게 되었는지, 어떤 부모를 떠
 
 ## 물티슈 한 장
 
-<figure>
-  <img src="{{ '/assets/images/wetwipes-origin.jpg' | relative_url }}" alt="물티슈 뚜껑 안쪽에 쓰여 있던 문구 — 세상이 처음인 아이를 위해, 부모가 처음인 당신을 위해.">
-  <figcaption>이 앱이 시작된 장면.</figcaption>
-</figure>
+{% include article-image.html src="/assets/images/articles/tiny-wetwipes-origin.webp" alt="물티슈 뚜껑 안쪽에 쓰여 있던 문구 — 세상이 처음인 아이를 위해, 부모가 처음인 당신을 위해." width=960 height=720 caption="이 앱이 시작된 장면." lead=true %}
 
 어느 날 아이 입가를 닦아주려 물티슈 뚜껑을 열었습니다. 뚜껑 안쪽에 이런 한 줄이 쓰여 있었습니다.
 
