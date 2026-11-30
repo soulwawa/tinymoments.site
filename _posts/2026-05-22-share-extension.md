@@ -10,8 +10,6 @@ description: 사진 앱에서 작은 위로로 가는 동안에 사라지는 순
 
 자기 전에 한 번, 출근하다 한 번, 회의 중에 슬쩍 한 번. 그러다 어떤 사진 앞에서 잠깐 멈추는 순간이 있어요. 오늘따라 그 표정이 유난한 날, 오래 잊고 있던 한 컷을 다시 만난 날. 그런 순간에 남기고 싶은 한 줄이 있습니다.
 
-{% include article-image.html src="/assets/images/articles/tiny-photo-share.webp" alt="담요 위 아기 양말과 뒤집어 놓은 휴대전화" width=960 height=640 caption="그날의 작은 물건 하나만으로도 사진을 남겨 두고 싶은 순간이 있습니다." lead=true %}
-
 ## 사라지는 거리
 
 문제는 그 다음입니다. 사진 앱을 닫고, 작은 위로를 열고, 사진을 다시 고르고 — 그 사이에 마음이 식어버립니다. 마음이 식는 데는 한 단계면 충분해요.
@@ -23,6 +21,14 @@ description: 사진 앱에서 작은 위로로 가는 동안에 사라지는 순
 v1.2.0은 그 거리를 줄이려는 시도입니다.
 
 사진 앱에서 마음에 드는 사진을 본 그 자리에서, 공유 버튼을 누르고 작은 위로를 선택하면 그대로 한 줄을 남길 수 있습니다. 사진을 다시 고르지 않아도, 앱을 새로 열지 않아도 됩니다. 한 줄만 남기고 닫으면, 그 순간이 카드 덱에 조용히 섞여 있다가 언젠가 다시 찾아옵니다.
+
+<div class="article-screens" markdown="1">
+
+{% include article-image.html src="/assets/images/articles/tiny-screen-photos-share-menu.webp" alt="사진 앱에서 노란 양말 사진을 선택한 뒤 연 공유 메뉴에 작은 위로 아이콘이 보이는 화면" width=900 height=893 caption="사진 앱의 공유 메뉴에서 작은 위로를 선택해요. (1.5.1 촬영)" kind="screen" %}
+
+{% include article-image.html src="/assets/images/articles/tiny-screen-share-entry.webp" alt="공유로 보낸 노란 양말 사진 아래에 노란 양말을 접었어요라는 한 줄과 저장하기 버튼이 보이는 화면" width=900 height=1047 caption="공유한 사진 아래에 한 줄을 쓰고 저장할 수 있어요. (1.5.1 촬영)" kind="screen" %}
+
+</div>
 
 ## "기록"이라는 단어가 무거운 사람들
 

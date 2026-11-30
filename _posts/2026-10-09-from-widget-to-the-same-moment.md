@@ -18,13 +18,13 @@ description: 사진 한 장과 짧은 기록을 남기고, 홈 화면 위젯에�
 
 작은 위로는 사진과 기록을 기기에 저장합니다. 회원가입 없이 시작할 수 있고, 위젯으로 일상 속에서 남겨 둔 순간을 다시 볼 수 있습니다.
 
+{% include article-image.html src="/assets/images/articles/tiny-screen-record-in-deck.webp" alt="작은 위로 카드 덱에 나타난 노란 양말 사진과 내가 남긴 기록 노란 양말을 접었어요" width=900 height=1399 caption="공유로 저장한 사진과 한 줄이 카드 덱에서 다시 보이는 장면이에요. (1.5.1 촬영)" kind="screen" %}
+
 ## 이렇게 시작해 보세요
 
 1. **사진과 짧은 기록을 남깁니다.** 앱에서 기억하고 싶은 아이 사진 한 장을 고르고 짧은 글을 붙여 기록합니다.
 2. **홈 화면에 작은 위로 위젯을 추가합니다.** 앱을 열지 않은 때에도 위젯의 사진과 문구를 볼 수 있습니다.
 3. **조금 더 보고 싶은 사진을 누릅니다.** 그때 위젯에 표시된 사진과 문구가 앱의 첫 카드로 이어집니다.
-
-{% include article-image.html src="/assets/images/articles/tiny-record-flow.webp" alt="남긴 사진을 다시 만나는 방법. 사진 한 장, 한 줄 기록, 위젯에서 보기" width=944 height=344 caption="사진과 한 줄을 남겨 두고 홈 위젯에서 다시 만나는 사용 흐름입니다." %}
 
 ## 위젯에서 보던 사진을 앱에서도 그대로
 
@@ -35,6 +35,14 @@ description: 사진 한 장과 짧은 기록을 남기고, 홈 화면 위젯에�
 오늘 남기고 싶은 사진 한 장부터 시작해 보세요.
 
 [App Store에서 작은 위로 받기]({{ site.app_store_url }})
+
+<div class="article-screens" markdown="1">
+
+{% include article-image.html src="/assets/images/articles/tiny-screen-home-widget.webp" alt="iPhone 홈 화면의 작은 위로 위젯에 나무 딸랑이 사진과 위로 문구, D+426이 표시된 모습" width=858 height=660 caption="iPhone 홈 화면의 사진 위젯에 위로 문구와 D+426이 함께 보여요. (1.5.1 촬영)" kind="screen" %}
+
+{% include article-image.html src="/assets/images/articles/tiny-screen-widget-opened-card.webp" alt="홈 위젯에서 본 나무 딸랑이 사진과 손주 얼굴 보니까 마음이 따뜻해지네 문구가 앱 첫 카드에 나타난 화면" width=900 height=1611 caption="홈 위젯을 누른 직후, 같은 사진과 문구가 앱의 첫 카드에 열렸어요. (1.5.1 촬영)" kind="screen" %}
+
+</div>
 
 ---
 

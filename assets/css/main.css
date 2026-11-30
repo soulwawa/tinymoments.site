@@ -460,17 +460,18 @@ body.body-home .site-footer {
     overflow-wrap: anywhere;
 }
 
-.post .article-with-image {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 16rem);
-    align-items: start;
-    gap: 1.5rem;
-    margin: 2rem 0;
+.post .article-screens {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin: 1.5rem 0;
 }
 
-.post .article-with-image .article-image,
-.post .article-with-image > div > :first-child {
-    margin-top: 0;
+.post .article-screens .article-image {
+    flex: 0 1 17rem;
+    min-width: 0;
+    margin: 0;
 }
 
 @media (max-width: 600px) {
@@ -479,10 +480,5 @@ body.body-home .site-footer {
         word-break: keep-all;
         overflow-wrap: anywhere;
         text-wrap: balance;
-    }
-
-    .post .article-with-image {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 0.5rem;
     }
 }
