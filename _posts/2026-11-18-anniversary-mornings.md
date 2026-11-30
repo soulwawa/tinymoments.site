@@ -18,22 +18,15 @@ description: 아이의 50일과 100일, 생일을 떠올리는 아침. 작은 �
 
 ## 아침에 한 번
 
-<div class="article-with-image" markdown="1">
-<div markdown="1">
-
 아이의 50일과 100일 단위 기념일, 매년 생일에 알림을 예약합니다. 같은 날에는 한 번, iPhone의 현지 시각 오전 9시로 정했어요.
 
 아침에 기념일을 알면 하루 중 마음이 내킬 때 사진을 한 장 남기거나 짧게 적어 둘 수 있어요.
 
-</div>
-
-{% include article-image.html src="/assets/images/articles/tiny-v150.webp" alt="작은 위로 1.5.0 기념일 알림 도식. 50일, 100일마다, 매년 생일." width=944 height=344 caption="1.5.0에서는 기념일 알림을 켜면 해당 날짜의 iPhone 현지 시각 오전 9시에 알림을 예약해요." %}
-
-</div>
-
 ## 기억하는 방법은 각자 다르니까
 
 알림을 받고 싶을 때 아이의 생년월일을 저장하고 알림을 허용할 수 있습니다. 날짜는 iPhone에 보관하고, 작은 위로는 그 기기에서 다음 기념일을 계산합니다.
+
+{% include article-image.html src="/assets/images/articles/tiny-screen-anniversary-enabled.webp" alt="작은 위로 설정의 기념일 알림 행 오른쪽에 허용됨이 표시된 화면" width=900 height=268 caption="알림을 허용한 뒤 앱 설정에 ‘허용됨’이 표시된 화면이에요. (1.5.1 촬영)" kind="screen" %}
 
 설정 방법과 이번 업데이트에서 달라진 부분은 [v1.5.0 릴리스 노트]({{ '/release/v1-5-0/' | relative_url }})에서 볼 수 있습니다.
 

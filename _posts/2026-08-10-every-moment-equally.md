@@ -8,13 +8,19 @@ description: 공유로 들어온 사진과 오래된 기록을 같은 기준으�
 
 사진 앱에서 작은 위로로 사진을 보내고 한 줄을 남겼는데, 카드 덱이나 위젯에서는 좀처럼 다시 만나지 못하는 일이 있었습니다. 기록은 분명 저장되어 있었지만, 보이지 않는 순간은 사라진 것처럼 느껴졌어요.
 
-{% include article-image.html src="/assets/images/articles/tiny-moments-equally.webp" alt="나무 장난감과 장화와 꽃을 찍은 세 장의 사진" width=960 height=640 caption="서로 다른 날에 남긴 사진이 한곳에서 다시 눈에 들어오는 장면입니다." lead=true %}
-
 ## 저장하는 곳과 다시 만나는 곳
 
 작은 위로는 처음 고른 덱 사진과 날짜를 남긴 기록 사진을 따로 보관합니다. 사진의 역할을 구분하고 기록을 안전하게 다루기 위한 구조입니다.
 
 하지만 다시 보여줄 때까지 그 구분이 이어질 필요는 없었습니다. 부모에게는 어디에서 저장했는지보다 그 사진에 담긴 순간이 더 중요하니까요. 그래서 카드 덱과 위젯은 두 종류의 사진과 기록을 하나의 후보 풀에서 바라보도록 바꿨습니다.
+
+<div class="article-screens" markdown="1">
+
+{% include article-image.html src="/assets/images/articles/tiny-screen-comfort.webp" alt="나무 딸랑이 사진 아래에 이렇게 애쓰는 네가 자랑스러워라는 문구가 표시된 앱 카드" width=900 height=1642 caption="사진 한 장 아래에 위로 문구가 놓인 카드예요. (1.5.1 촬영)" kind="screen" %}
+
+{% include article-image.html src="/assets/images/articles/tiny-screen-record-in-deck.webp" alt="작은 위로 카드 덱에 나타난 노란 양말 사진과 내가 남긴 기록 노란 양말을 접었어요" width=900 height=1399 caption="공유로 저장한 사진과 한 줄이 카드 덱에서 다시 보이는 장면이에요. (1.5.1 촬영)" kind="screen" %}
+
+</div>
 
 ## 최신순을 선택하지 않은 이유
 
@@ -29,6 +35,8 @@ description: 공유로 들어온 사진과 오래된 기록을 같은 기준으�
 어떤 순간은 저장한 날보다 한참 뒤에 더 큰 위로가 됩니다. 정신없이 지나간 날의 사진 한 장이 예상하지 못한 아침에 위젯에 나타나고, 짧게 적어둔 한 줄이 카드 사이에서 다시 읽히는 것. 작은 위로는 그런 우연을 조금 더 공평하게 만들고 싶었습니다.
 
 새로 들어온 순간도, 오래 기다린 순간도 다시 나타날 기회를 갖도록. v1.3.1은 눈에 잘 띄지 않던 경계를 하나 걷어낸 업데이트입니다.
+
+{% include article-image.html src="/assets/images/articles/tiny-screen-shared-photo-widget.webp" alt="iPhone 홈 화면의 작은 위로 위젯에 노란 양말 사진과 위로 문구가 표시된 모습" width=620 height=657 caption="공유로 저장했던 노란 양말 사진이 iPhone 홈 위젯에 표시돼요. (1.5.1 촬영)" kind="screen" %}
 
 ---
 

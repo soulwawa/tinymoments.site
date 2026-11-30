@@ -16,13 +16,15 @@ description: 위젯에 D-day를 더한 이유, 그리고 잠금화면에서 사�
 
 지친 부모에게 "한 번 더 누르세요"는 한 단계가 너무 많을 때가 있습니다. 그래서 D-day는 위젯에 먼저 두기로 했습니다. 홈 화면을 한 번 스쳐 지나가는 동안에도, 오늘이 함께한 며칠째인지가 조용히 보이도록.
 
-{% include article-image.html src="/assets/images/articles/tiny-widget-places.webp" alt="위젯에 남겨 두는 위로. 홈 화면, 잠금화면" width=944 height=344 caption="홈에는 사진과 위로를, 잠금화면에는 사진 없이 글과 함께한 날을 담았어요." %}
+{% include article-image.html src="/assets/images/articles/tiny-screen-home-widget.webp" alt="iPhone 홈 화면의 작은 위로 위젯에 나무 딸랑이 사진과 위로 문구, D+426이 표시된 모습" width=858 height=660 caption="iPhone 홈 화면의 사진 위젯에 위로 문구와 D+426이 함께 보여요. (1.5.1 촬영)" kind="screen" %}
 
 ## 잠금화면에서 사진을 뺀 결정
 
 잠금화면 위젯에서 사진을 뺐습니다. 사진 앱이 사진을 뺀다니 이상하게 들릴 수도 있겠습니다.
 
 이유는 단순했습니다. 사진은 카드 덱과 홈 위젯에서 이미 충분히 만나고 있고, 잠금화면은 하루에 가장 자주 보는 화면이니까요. 그 자리엔 한 장의 이미지보다 한 줄의 위로와 D+N 숫자가 더 어울렸습니다. 잠금만 깨워도 받는 짧은 인사처럼.
+
+{% include article-image.html src="/assets/images/articles/tiny-screen-lock-widget-1-1.webp" alt="iPhone 잠금화면의 날짜와 시계 아래에 사진 없이 D+3과 흰색 위로 문구가 표시된 모습" width=760 height=2027 caption="1.1.0 당시 잠금화면 위젯에는 사진 없이 D+3과 위로 문구가 표시됐어요." kind="screen" %}
 
 ## 함께한 날을 센다는 것
 

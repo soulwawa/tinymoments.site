@@ -10,13 +10,19 @@ description: 사진을 고치는 기능이 아니라, 사진에 온도를 더하
 
 그래서 처음엔 "사진 보정 기능을 넣을까" 생각했습니다. 밝기, 채도, 필터 강도까지 만질 수 있는 에디터. 그런데 만들다 보니 이상했어요. 작은 위로는 사진을 잘 찍은 사람에게 주는 상이 아니라, 이미 찍어둔 사진에 위로를 얹는 앱입니다. 슬라이더를 만지작거리게 하는 순간, "더 잘 찍었어야 했나"라는 생각이 끼어들 자리가 생깁니다. 그건 이 앱이 하고 싶은 말이 아니었습니다.
 
-{% include article-image.html src="/assets/images/articles/tiny-ivory-tone.webp" alt="창가에서 빛을 받는 아이보리 천과 나무 딸랑이" width=960 height=640 caption="아이보리 톤을 만들며 떠올린 따뜻한 질감과 빛입니다." lead=true %}
-
 ## 도구가 아니라 분위기
 
 그래서 감성 톤은 에디터가 아니라 스위치 하나로 만들었습니다. 아이보리 톤 하나, 켜거나 끄거나. 사진마다 다르게 손보지 않고, 카드 전체에 같은 공기를 입힙니다. 고치는 게 아니라 온도를 바꾸는 일이라고 생각했어요.
 
 원본 사진은 그대로 보관됩니다. 감성 톤은 보여줄 때만 살짝 덧입혀지는 것이고, 언제든 끄면 원래 사진으로 돌아갑니다. 사진을 "고쳐야 할 대상"으로 만들고 싶지 않았습니다.
+
+<div class="article-screens" markdown="1">
+
+{% include article-image.html src="/assets/images/articles/tiny-screen-ivory-off.webp" alt="감성 톤을 끈 상태에서 본 창가의 나무 딸랑이와 천 사진" width=900 height=1143 caption="감성 톤을 끄고 본 사진. (1.5.1 촬영)" kind="screen" %}
+
+{% include article-image.html src="/assets/images/articles/tiny-screen-ivory-on.webp" alt="감성 톤을 켜 같은 나무 딸랑이와 천 사진에 따뜻한 빛이 더해진 화면" width=900 height=1143 caption="같은 사진에 Ivory 감성 톤을 켠 화면. (1.5.1 촬영)" kind="screen" %}
+
+</div>
 
 ## 다시, 물티슈 문구
 
@@ -31,6 +37,8 @@ description: 사진을 고치는 기능이 아니라, 사진에 온도를 더하
 이번 업데이트에는 카드를 사진으로 저장하고 공유하는 기능도 함께 넣었습니다. 앱 안에서만 보던 카드를 밖으로 꺼낼 수 있게 됐어요. 감성 톤을 입힌 카드를 배우자에게 보내거나, 사진첩에 따로 저장해두는 용도로 써주시면 좋겠습니다.
 
 이미 모든 부모는 잘하고 있습니다. 사진 한 장에 온도만 살짝 더했을 뿐, 그 사진이 담고 있는 순간은 원래도 충분했습니다.
+
+{% include article-image.html src="/assets/images/articles/tiny-screen-card-export.webp" alt="나무 딸랑이 카드의 사진 미리보기와 이미지 저장 버튼이 보이는 iPhone 공유 메뉴" width=900 height=847 caption="카드의 공유 메뉴에 ‘이미지 저장’이 표시돼요. (1.5.1 촬영)" kind="screen" %}
 
 ---
 
