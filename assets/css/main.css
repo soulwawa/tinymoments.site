@@ -156,9 +156,18 @@ body:has(.analytics-consent:not([hidden])) { padding-bottom: 10rem; }
 }
 .hero .tagline {
     font-size: 1.1rem;
-    color: var(--text-muted);
-    margin-bottom: 2.5rem;
+    color: var(--text-body);
+    margin-bottom: 0.75rem;
     line-height: 1.6;
+    word-break: keep-all;
+}
+.hero .widget-guide {
+    margin-bottom: 1.75rem;
+}
+.hero .widget-guide a {
+    display: inline-block;
+    color: inherit;
+    text-underline-offset: 0.2em;
 }
 
 .app-store-link {
