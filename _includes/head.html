@@ -10,6 +10,10 @@
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
   {% include analytics.html %}
+  {%- if page.layout == 'home' %}
+  <link rel="icon" href="{{ '/assets/images/home/icon.png' | relative_url }}" type="image/png">
+  <script defer src="{{ '/assets/js/home.js' | relative_url }}"></script>
+  {%- endif %}
   {%- if page.inline_analytics_consent %}
   <style>
     .analytics-consent {
